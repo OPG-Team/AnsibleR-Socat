@@ -1,0 +1,11 @@
+# {{ description }}
+[Unit]
+Description={{ description }}
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/socat TCP-LISTEN:{{ listen_port }},reuseaddr,fork TCP:{{ target }}
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

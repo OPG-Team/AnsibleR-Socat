@@ -1,0 +1,8 @@
+---
+# defaults file for roles/socat_service
+
+
+listen_port: 9000
+target: "127.0.0.1:8000"
+service_name: "socat-proxy"
+description: "Socat TCP proxy service"
